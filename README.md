@@ -1,11 +1,12 @@
 # Data and document automation — work samples
 
 Small tools and samples that show how I work rather than describe it: what the rules are, what happens when
-the input breaks them, and how the result is verified. Both run on Python 3.9+ with the standard
-library, so there is nothing to install before trying them. A third folder holds Russian text samples
-written to a synthetic brief.
+the input breaks them, and how the result is verified. There are nine: seven code samples and two folders
+of text samples. `data-cleaning/` and `annotation-qa/` run on Python 3.9+ with the standard library alone;
+samples with dependencies list them in `requirements.txt` or `package.json`.
 
-All inputs here are synthetic. No client data appears in this repository.
+Inputs are synthetic or public (the books.toscrape.com sandbox, Wikipedia and USGS texts). No client data
+appears in this repository.
 
 | Sample | What it does | Proof included |
 |---|---|---|
@@ -19,7 +20,7 @@ All inputs here are synthetic. No client data appears in this repository.
 | [`form-leads-router/`](form-leads-router) | Site-form webhook (Flask): Tilda form-urlencoded and WordPress/CF7 JSON, phone and email normalisation, honeypot, 10-minute dedupe, fan-out to Google Sheets, Telegram and SMTP with a SQLite outbox and a `retry` command | 60 offline tests |
 | [`marketplace-api-sync/`](marketplace-api-sync) | Ozon Seller API ⇄ Excel CLI: export products with prices and stocks, update them from an edited sheet (dry-run diff by default, `--apply`, batching, 429 retry, sheet validation), export FBS postings for a date range | 54 tests against a local fake API, synthetic data |
 
-## The idea both samples share
+## The idea behind the data samples
 
 An automation that guesses is worse than one that stops. `03/04/2026` can be 3 April or 4 March, so
 the cleaner rejects that row and says why instead of picking one. A gold file that fails its own
@@ -31,6 +32,8 @@ overwritten silently, and a missing column, an empty file or a missing output di
 run before anything is written.
 
 ## Running them
+
+The two samples without dependencies, as an example; the other samples have their own run steps in their READMEs.
 
 ```bash
 cd data-cleaning
