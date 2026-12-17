@@ -24,13 +24,3 @@ counted on the text after that line, spaces included.
 - **Clarity.** Plain words, concrete steps, no filler openings and no closing recaps.
 - **Tone for the platform.** The same subject is handled three ways: an explanatory blog voice, a
   light community-page voice with a joke against the writer's own studio, and a compact sales block.
-
-## Limits
-
-- Samples were written to a synthetic brief. They are not client work.
-- No claim of past clients, sales results, reach, conversions, or A/B outcomes is made or implied.
-- Nothing here is evidence of subject-matter expertise. The topic is deliberately neutral.
-- Health, finance and legal topics are avoided on purpose: such texts need the client's own facts
-  and sources, and a sample cannot supply them.
-- The texts contain no statistics, quotes, prices or guarantees, because none can be backed up here.
-- Russian only. Other languages are a separate sample, not implied by this one.
